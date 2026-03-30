@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tag 4: Zinsen, Konditionen & Tilgung</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+
+<nav class="site-nav">
+  <a class="logo" href="../index.html" style="text-decoration:none;">Immo<span>Finanzierung</span> Pro</a>
+  <div class="nav-days">
+    <a href="tag-01.html" class="nav-day-btn" data-day="1">Tag 1</a>
+    <a href="tag-02.html" class="nav-day-btn" data-day="2">Tag 2</a>
+    <a href="tag-03.html" class="nav-day-btn" data-day="3">Tag 3</a>
+    <a href="tag-04.html" class="nav-day-btn active" data-day="4">Tag 4</a>
+    <a href="tag-05.html" class="nav-day-btn" data-day="5">Tag 5</a>
+    <a href="tag-06.html" class="nav-day-btn" data-day="6">Tag 6</a>
+    <a href="tag-07.html" class="nav-day-btn" data-day="7">Tag 7</a>
+    <a href="tag-08.html" class="nav-day-btn" data-day="8">Tag 8</a>
+    <a href="tag-09.html" class="nav-day-btn" data-day="9">Tag 9</a>
+    <a href="tag-10.html" class="nav-day-btn" data-day="10">Tag 10</a>
+  </div>
+</nav>
+
+<div class="page-header">
+  <div class="container">
+    <div class="day-label">Tag 4 von 10</div>
+    <h1>Zinsen, Konditionen &amp; Tilgung</h1>
+    <p class="subtitle">Zinsbindung strategisch wählen, Sondertilgungen nutzen und Anschlussfinanzierung planen</p>
+    <div class="day-progress-bar"><div class="fill" style="width:40%"></div></div>
+  </div>
+</div>
+
+<div class="container">
+
+  <!-- Lernziele -->
+  <div class="section">
+    <h2>Was Sie heute lernen</h2>
+    <ul class="objectives-list">
+      <li>Sollzins vs. effektiven Jahreszins unterscheiden</li>
+      <li>Zinsbindungsdauer strategisch wählen</li>
+      <li>Tilgungsrate und ihre Auswirkungen verstehen</li>
+      <li>Sondertilgungen optimal einsetzen</li>
+      <li>Forward-Darlehen und Anschlussfinanzierung planen</li>
+      <li>Vorfälligkeitsentschädigung berechnen und vermeiden</li>
+    </ul>
+  </div>
+
+  <!-- Video -->
+  <div class="section">
+    <h2>🎥 Videos zum Thema</h2>
+    <div class="video-section">
+      <div class="video-placeholder">
+        <div class="video-play-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg>
+        </div>
+        <div class="video-title">Zinsbindung richtig wählen – 5, 10, 15 oder 20 Jahre?</div>
+        <div class="video-duration">ca. 20 Minuten</div>
+      </div>
+      <div class="video-placeholder">
+        <div class="video-play-btn">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="white"><polygon points="5,3 19,12 5,21"/></svg>
+        </div>
+        <div class="video-title">Tilgungsstrategie für Immobilieninvestoren</div>
+        <div class="video-duration">ca. 17 Minuten</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 1. Zinsen -->
+  <div class="section">
+    <h2>1. Sollzins vs. Effektiver Jahreszins</h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Sollzins (Nominalzins)</h3>
+        <p>Der reine Zinssatz auf die Darlehenssumme – <strong>ohne</strong> weitere Kosten. Wird für die Berechnung der Monatsrate verwendet.</p>
+        <div class="formula-box">
+          <div class="formula-title">Formel Monatsrate</div>
+          <div class="formula">Rate = Darlehen × (Zins + Tilgung) ÷ 12</div>
+          <div class="formula-result">500.000 × (3,8% + 2,0%) ÷ 12 = 2.417 €/Monat</div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Effektiver Jahreszins</h3>
+        <p>Berücksichtigt <strong>alle Kosten</strong> der Finanzierung: Sollzins + Bearbeitungsgebühren + Bereitstellungszinsen. Gesetzlich vorgeschriebene Vergleichsgröße.</p>
+        <div class="info-box blue">
+          <div class="info-box-icon">💡</div>
+          <div class="info-box-body"><p>Immer den <strong>effektiven Jahreszins</strong> zum Vergleich nutzen! Der Sollzins allein ist irreführend.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 2. Zinsbindung -->
+  <div class="section">
+    <h2>2. Zinsbindung – Strategische Entscheidung</h2>
+    <p>Die Zinsbindungsdauer ist eine der wichtigsten Entscheidungen bei der Immobilienfinanzierung. Sie beeinflusst Ihre Monatsrate, Planungssicherheit und das Zinsänderungsrisiko.</p>
+
+    <div class="chart-wrapper">
+      <h3>Restschuld nach 10 Jahren bei verschiedenen Tilgungsraten (500.000 € | 3,8 % Zins)</h3>
+      <div class="chart-canvas-wrap">
+        <canvas id="chart-restschuld" height="260"></canvas>
+      </div>
+    </div>
+
+    <div class="grid-4" style="margin-top:1.5rem;">
+      <div class="card">
+        <div class="kpi-box" style="border:none;padding:0;box-shadow:none;text-align:left;">
+          <div class="kpi-val" style="font-size:1.3rem;">5 Jahre</div>
+          <div class="kpi-label">Kurze Zinsbindung</div>
+        </div>
+        <p style="font-size:.85rem;margin-top:.75rem;color:var(--text-muted);">Niedrigster Zinssatz. Hohes Prolongationsrisiko. Geeignet bei erwarteten sinkenden Zinsen.</p>
+        <span class="badge gold">Flexibel</span>
+      </div>
+      <div class="card">
+        <div class="kpi-box" style="border:none;padding:0;box-shadow:none;text-align:left;">
+          <div class="kpi-val" style="font-size:1.3rem;">10 Jahre</div>
+          <div class="kpi-label">Standardbindung</div>
+        </div>
+        <p style="font-size:.85rem;margin-top:.75rem;color:var(--text-muted);">Balance zwischen Sicherheit und Kosten. Beliebteste Wahl. Nach 10 Jahren kündbar (§ 489 BGB).</p>
+        <span class="badge green">Standard</span>
+      </div>
+      <div class="card">
+        <div class="kpi-box" style="border:none;padding:0;box-shadow:none;text-align:left;">
+          <div class="kpi-val" style="font-size:1.3rem;">15 Jahre</div>
+          <div class="kpi-label">Mittlere Bindung</div>
+        </div>
+        <p style="font-size:.85rem;margin-top:.75rem;color:var(--text-muted);">Mehr Sicherheit, leicht höherer Zins. Empfehlenswert in Niedrigzinsphasen.</p>
+        <span class="badge blue">Sicher</span>
+      </div>
+      <div class="card">
+        <div class="kpi-box" style="border:none;padding:0;box-shadow:none;text-align:left;">
+          <div class="kpi-val" style="font-size:1.3rem;">20 Jahre</div>
+          <div class="kpi-label">Lange Bindung</div>
+        </div>
+        <p style="font-size:.85rem;margin-top:.75rem;color:var(--text-muted);">Maximale Planungssicherheit. Höchster Zinssatz. Nur bei historisch niedrigen Zinsen sinnvoll.</p>
+        <span class="badge blue">Max. Sicherheit</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- 3. Tilgung vergleichen -->
+  <div class="section">
+    <h2>3. Tilgungsraten im Vergleich</h2>
+
+    <div class="chart-wrapper">
+      <h3>Laufzeitvergleich: 1 %, 2 % und 3 % Anfangstilgung (500.000 € | 3,8 % Zins)</h3>
+      <div class="chart-canvas-wrap">
+        <canvas id="chart-tilgung" height="260"></canvas>
+      </div>
+    </div>
+
+    <div class="grid-3" style="margin-top:1rem;">
+      <div class="kpi-box">
+        <div class="kpi-val red">1 % Tilgung</div>
+        <div class="kpi-label">Laufzeit: ca. 46 Jahre | Rate: 1.992 €/Monat</div>
+      </div>
+      <div class="kpi-box">
+        <div class="kpi-val gold">2 % Tilgung</div>
+        <div class="kpi-label">Laufzeit: ca. 30 Jahre | Rate: 2.417 €/Monat</div>
+      </div>
+      <div class="kpi-box">
+        <div class="kpi-val green">3 % Tilgung</div>
+        <div class="kpi-label">Laufzeit: ca. 23 Jahre | Rate: 2.842 €/Monat</div>
+      </div>
+    </div>
+
+    <div class="info-box gold" style="margin-top:1rem;">
+      <div class="info-box-icon">💡</div>
+      <div class="info-box-body">
+        <h4>Profi-Tipp: Mindesttilgung 2 %</h4>
+        <p>Manche Banken akzeptieren 1 % Anfangstilgung. Das ist für Kapitalanleger verlockend (niedrigere Rate), aber gefährlich: Bei steigenden Zinsen nach der Zinsbindung ist die Restschuld noch sehr hoch. Profis tilgen mindestens 2 %, besser 2,5–3 %.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. Sondertilgungen -->
+  <div class="section">
+    <h2>4. Sondertilgungen strategisch einsetzen</h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Was sind Sondertilgungen?</h3>
+        <p>Über die reguläre Monatsrate hinausgehende Einmalzahlungen, die direkt vom Darlehenskapital abgezogen werden. Reduzieren die Restschuld und damit zukünftige Zinsen.</p>
+        <ul>
+          <li>Meist 5–10 % p.a. des Ursprungsdarlehens erlaubt</li>
+          <li>Ohne Vorfälligkeitsentschädigung</li>
+          <li>Optimal für Bonuszahlungen, Erbschaften oder Mietüberschüsse</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Beispielrechnung Sondertilgung</h3>
+        <table class="data-table">
+          <thead><tr><th>Sondertilgung/Jahr</th><th>Restschuld (J.10)</th><th>Laufzeit gesamt</th></tr></thead>
+          <tbody>
+            <tr><td>0 €</td><td>422.000 €</td><td>ca. 30 Jahre</td></tr>
+            <tr><td>5.000 €</td><td>372.000 €</td><td>ca. 26 Jahre</td></tr>
+            <tr><td>10.000 €</td><td>322.000 €</td><td>ca. 23 Jahre</td></tr>
+            <tr><td>20.000 €</td><td>222.000 €</td><td>ca. 18 Jahre</td></tr>
+          </tbody>
+        </table>
+        <p style="font-size:.8rem;color:var(--text-muted);margin-top:.5rem;">Basis: 500.000 € | 3,8 % | 2 % Tilgung</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- 5. Interaktiver Tilgungsrechner -->
+  <div class="section">
+    <h2>5. Interaktiver Tilgungsrechner mit Sondertilgung</h2>
+    <div id="calc-repayment" class="calculator">
+      <div class="calc-header">
+        <span style="font-size:1.3rem;">📈</span>
+        <h3>Tilgungsrechner mit Sondertilgung</h3>
+      </div>
+      <div class="calc-body">
+        <div class="calc-inputs">
+          <div class="input-group">
+            <label>Darlehensbetrag</label>
+            <input type="range" id="rep-betrag" min="50000" max="2000000" step="10000" value="500000">
+            <div class="input-value-display" id="rep-betrag-val">500.000 €</div>
+          </div>
+          <div class="input-group">
+            <label>Zinssatz p.a.</label>
+            <input type="range" id="rep-zins" min="1.0" max="8.0" step="0.1" value="3.8">
+            <div class="input-value-display" id="rep-zins-val">3,80 %</div>
+          </div>
+          <div class="input-group">
+            <label>Anfangstilgung p.a.</label>
+            <input type="range" id="rep-tilgung" min="0.5" max="5.0" step="0.1" value="2.0">
+            <div class="input-value-display" id="rep-tilgung-val">2,00 %</div>
+          </div>
+          <div class="input-group">
+            <label>Jährliche Sondertilgung</label>
+            <input type="range" id="rep-sonder" min="0" max="50000" step="1000" value="5000">
+            <div class="input-value-display" id="rep-sonder-val">5.000 €</div>
+          </div>
+        </div>
+        <div class="calc-results">
+          <div class="result-row"><span class="r-label">Monatliche Rate</span><span class="r-value" id="rep-rate">–</span></div>
+          <div class="result-row"><span class="r-label">Restschuld nach 10 Jahren (mit Sonder)</span><span class="r-value" id="rep-restschuld10">–</span></div>
+          <div class="result-row highlight"><span class="r-label">Ersparnis durch Sondertilgung</span><span class="r-value" id="rep-ersparnis">–</span></div>
+          <div style="margin-top:.75rem;">
+            <canvas id="chart-repayment" height="220"></canvas>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 6. Anschlussfinanzierung -->
+  <div class="section">
+    <h2>6. Anschlussfinanzierung &amp; Forward-Darlehen</h2>
+    <div class="grid-2">
+      <div class="card">
+        <h3>Anschlussfinanzierung</h3>
+        <p>Nach Ablauf der Zinsbindung muss die Restschuld neu finanziert werden (Prolongation). Die Bank macht ein Prolongationsangebot – Sie müssen aber <strong>nicht annehmen</strong>!</p>
+        <div class="info-box gold">
+          <div class="info-box-icon">💡</div>
+          <div class="info-box-body"><p>Spätestens <strong>6–12 Monate vor Ablauf</strong> der Zinsbindung bei anderen Banken Angebote einholen. Das stärkt Ihre Verhandlungsposition erheblich.</p></div>
+        </div>
+      </div>
+      <div class="card">
+        <h3>Forward-Darlehen</h3>
+        <p>Sichern Sie sich heutige Konditionen für eine zukünftige Anschlussfinanzierung – bis zu 60 Monate im Voraus. Pro Monat Vorlaufzeit ca. 0,01–0,02 % Zinsaufschlag.</p>
+        <table class="data-table" style="margin-top:.75rem;">
+          <thead><tr><th>Vorlaufzeit</th><th>Aufschlag</th></tr></thead>
+          <tbody>
+            <tr><td>12 Monate</td><td>+0,12–0,24 %</td></tr>
+            <tr><td>24 Monate</td><td>+0,24–0,48 %</td></tr>
+            <tr><td>36 Monate</td><td>+0,36–0,72 %</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="info-box blue" style="margin-top:1rem;">
+      <div class="info-box-icon">⚖️</div>
+      <div class="info-box-body">
+        <h4>§ 489 BGB – Kündigungsrecht nach 10 Jahren</h4>
+        <p>Egal wie lang Ihre Zinsbindung ist: Nach 10 Jahren können Sie das Darlehen mit <strong>6 Monaten Kündigungsfrist</strong> kostenlos kündigen. Keine Vorfälligkeitsentschädigung! Ideal für Aufteiler oder bei geplanten Verkäufen.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Zusammenfassung -->
+  <div class="section">
+    <div class="info-box green">
+      <div class="info-box-icon">✅</div>
+      <div class="info-box-body">
+        <h4>Zusammenfassung Tag 4</h4>
+        <p>Immer effektiven Jahreszins vergleichen. Zinsbindung nach Zinsniveau und Planungshorizont wählen. Mindestens 2 % Anfangstilgung. Sondertilgungsrechte vereinbaren und nutzen. Anschlussfinanzierung frühzeitig planen. Nach 10 Jahren immer frei kündbar.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Mark Done -->
+  <div style="text-align:center; margin:1.5rem 0;">
+    <button id="mark-done-btn" data-day="4" class="day-nav-btn next" style="font-size:1rem;padding:1rem 2rem;">
+      Tag 4 als erledigt markieren ✓
+    </button>
+  </div>
+
+  <!-- Day Navigation -->
+  <div class="day-nav">
+    <a href="tag-03.html" class="day-nav-btn">← Zurück: Tag 3</a>
+    <div class="day-nav-center">Tag 4 von 10</div>
+    <a href="tag-05.html" class="day-nav-btn next">Weiter: Tag 5 →</a>
+  </div>
+
+</div>
+
+<footer>
+  <p>Professionelle Immobilienfinanzierung – 10-Tage-Training | Alle Beispiele dienen nur zu Bildungszwecken.</p>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<script src="../js/main.js"></script>
+<script src="../js/calculators.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', function() {
+  const fmtEur = (n) => new Intl.NumberFormat('de-DE',{maximumFractionDigits:0}).format(n) + ' €';
+
+  // Restschuld-Chart
+  const canvasRS = document.getElementById('chart-restschuld');
+  if (canvasRS) {
+    const P = 500000, r = 3.8;
+    const rates = [1.0, 2.0, 3.0];
+    const colors = ['#dc2626','#c9a84c','#16a34a'];
+    const datasets = rates.map((t, i) => {
+      const monthly = P * (r/100 + t/100) / 12;
+      const mRate = r/100/12;
+      let bal = P;
+      const data = [Math.round(bal)];
+      for (let y = 0; y < 10; y++) {
+        for (let m = 0; m < 12; m++) {
+          const int = bal * mRate;
+          const rep = Math.min(monthly - int, bal);
+          bal = Math.max(0, bal - rep);
+        }
+        data.push(Math.round(bal));
+      }
+      return { label: t + '% Tilgung', data, borderColor: colors[i], backgroundColor: colors[i]+'22', fill: false, tension: .4, borderWidth: 2 };
+    });
+    new Chart(canvasRS, {
+      type: 'line',
+      data: { labels: Array.from({length:11},(_,i)=>'Jahr '+i), datasets },
+      options: {
+        responsive: true,
+        plugins: { tooltip: { callbacks: { label: ctx => ctx.dataset.label + ': ' + fmtEur(ctx.parsed.y) } } },
+        scales: { y: { ticks: { callback: v => fmtEur(v) } } }
+      }
+    });
+  }
+
+  // Tilgungsverlauf Chart
+  const canvasTilg = document.getElementById('chart-tilgung');
+  if (canvasTilg) {
+    const P = 500000, r = 3.8;
+    const rates = [1.0, 2.0, 3.0];
+    const colors = ['#dc2626','#c9a84c','#16a34a'];
+    const datasets = rates.map((t, i) => {
+      const monthly = P * (r/100 + t/100) / 12;
+      const mRate = r/100/12;
+      let bal = P;
+      const data = [Math.round(bal)];
+      for (let y = 0; y < 45; y++) {
+        for (let m = 0; m < 12; m++) {
+          const int = bal * mRate;
+          const rep = Math.min(monthly - int, bal);
+          bal = Math.max(0, bal - rep);
+        }
+        data.push(Math.round(bal));
+        if (bal <= 0) break;
+      }
+      return { label: t + '% Tilgung', data, borderColor: colors[i], backgroundColor: 'transparent', tension: .4, borderWidth: 2 };
+    });
+    const maxLen = Math.max(...datasets.map(d=>d.data.length));
+    new Chart(canvasTilg, {
+      type: 'line',
+      data: { labels: Array.from({length:maxLen},(_,i)=>'Jahr '+i), datasets },
+      options: {
+        responsive: true,
+        plugins: { tooltip: { callbacks: { label: ctx => ctx.dataset.label + ': ' + fmtEur(ctx.parsed.y) } } },
+        scales: { y: { ticks: { callback: v => fmtEur(v) } } }
+      }
+    });
+  }
+});
+</script>
+</body>
+</html>
